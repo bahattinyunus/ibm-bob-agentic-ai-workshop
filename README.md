@@ -2,6 +2,9 @@
 
 # IBM Bob · Eyleyen Yapay Zekâ İş Başında (Agentic AI in Action)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **Üniversite öğrencileri, yazılım mühendisleri ve yapay zekâ araştırmacıları için kapsamlı, uygulamalı ve otonom yazılım geliştirme ekosistemi.**  
 > Yapay zekâyı salt bir satır tamamlama (autocomplete) veya metin üreten sohbet robotu (chatbot) olarak değil; planlayan, izin isteyerek araçları yöneten, karmaşık kod tabanlarını analiz eden, testlerle kendini doğrulayan ve insan denetiminde hareket eden **Ajanik bir İş Ortağı (Agentic Partner)** olarak kullanıyoruz.
 
